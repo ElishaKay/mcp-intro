@@ -4,9 +4,9 @@
 
 ## TL;DR
 
-Peek.com amazing experience covers every major destination worldwide, has 300,000+ verified activities and millions of authentic reviews. Let AI help you find the best experiences for your next trip.
+[Peek.com](https://peek.com) amazing experiences cover every major destination worldwide, 300,000+ verified activities, and millions of authentic reviews. Let AI help you find the best experiences for your next trip.
 
-## Ask it questions like
+### Ask Questions Like
 
 * "Grandparents in town for weekend. Fun experiences for them and the grandkids?"
 * "Create a table comparing and contrasting 5 food tours in Rome, including duration, price, and what's included."
@@ -20,7 +20,7 @@ Peek.com amazing experience covers every major destination worldwide, has 300,00
 * Bug reports: [Feedback Form](https://tally.so/r/wk2Gl1)
 * Custom GPT (backup option): [Peek's OpenAI CustomGPT](https://chatgpt.com/g/g-68ba0d2499ec8191bf6e119df33ac586-peek-experiences)
 
-Peek's MCP validates that the experience is actually available in the timeframe you're looking to go and provides deep links making snapping up that last spot easy.
+Peek's MCP validates that the experience is actually available in the timeframe you're looking for and provides deep links making snapping up that last spot easy.
 
 ## Why a Peek Remote MCP Server?
 
@@ -28,7 +28,7 @@ Organizing the perfect trip used to be a lot of work, involving many hours of re
 
 Today's AIs know everything about the city you're traveling to, its attractions, the quality of the hotels, and the hidden gems.
 
-### But there's a problem...
+### But There's a Problem...
 
 Planning the best things to do has remained an elusive challenge. Listed experiences often have out-of-date descriptions or are out of season or already booked out.
 
@@ -36,7 +36,7 @@ Planning the best things to do has remained an elusive challenge. Listed experie
 
 This is where the Peek.com Remote MCP Server comes in. It is a free service that makes your AI assistant smarter, giving it access to the greatest experiences with real-time availability and prices for a better trip planning experience.
 
-## But What is a Remote MCP Server?
+## What Is a Remote MCP Server?
 
 MCP stands for Model Context Protocol. It is a standard originally introduced by Anthropic in Nov 2024. It is a tool that you can connect to your AI assistant. It allows your AI assistant to request and understand information about relevant experiences as based on your prompts.
 
@@ -53,3 +53,7 @@ Peek's MCP Server does not collect or store any personal information that you ma
 * Microsoft Copilot - Copilot Studio can add MCP tools; VS Code GitHub Copilot and Visual Studio support MCP server clients; Windows is adding platform-level MCP.
 * Perplexity - No MCP support yet.
 * xAI Grok - No MCP support yet.
+
+## Where Is the Code?
+
+Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, Peek's Remote MCP Server is a proprietary service. The code for this project is not open source at this time.
