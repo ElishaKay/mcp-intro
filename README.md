@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-[Peek.com](https://peek.com) amazing experiences cover every major destination worldwide, 300,000+ verified activities, and millions of authentic reviews. Let AI help you find the best experiences for your next trip.
+[Peek.com](https://peek.com)'s amazing experiences cover every major destination worldwide, 300,000+ verified activities, and millions of authentic reviews. Let AI help you find the best experiences for your next trip.
 
 ### Ask Questions Like
 
@@ -20,7 +20,7 @@
 * Bug reports: [Feedback Form](https://tally.so/r/wk2Gl1)
 * Custom GPT (backup option): [Peek's OpenAI CustomGPT](https://chatgpt.com/g/g-68ba0d2499ec8191bf6e119df33ac586-peek-experiences)
 
-Peek's MCP validates that the experience is actually available in the timeframe you're looking for and provides deep links making snapping up that last spot easy.
+[Peek's MCP Server](https://peek.com/mcp) validates that the experience is actually available in the timeframe you're looking for and provides deep links making snapping up that last spot easy.
 
 ## Why a Peek Remote MCP Server?
 
@@ -34,7 +34,7 @@ Planning the best things to do has remained an elusive challenge. Listed experie
 
 ### Introducing the Solution
 
-This is where the Peek.com Remote MCP Server comes in. It is a free service that makes your AI assistant smarter, giving it access to the greatest experiences with real-time availability and prices for a better trip planning experience.
+This is where the [Peek.com Remote MCP Server](https://peek.com/mcp) comes in. It is a free service that makes your AI assistant smarter, giving it access to the greatest experiences with real-time availability and prices for a better trip planning experience.
 
 ## What Is a Remote MCP Server?
 
@@ -42,7 +42,7 @@ MCP stands for Model Context Protocol. It is a standard originally introduced by
 
 ## What About Privacy?
 
-Peek's MCP Server does not collect or store any personal information that you may have shared with your AI assistant. It is designed to answer requests around experience listings, availability, and pricing in an AI friendly format.
+[Peek's MCP Server](https://peek.com/mcp) does not collect or store any personal information that you may have shared with your AI assistant. It is designed to answer requests around experience listings, availability, and pricing in an AI friendly format.
 
 ## Which Assistants Support Remote MCPs?
 
@@ -56,4 +56,4 @@ Peek's MCP Server does not collect or store any personal information that you ma
 
 ## Where Is the Code?
 
-Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, Peek's Remote MCP Server is a proprietary service. The code for this project is not open source at this time.
+Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, [Peek's Remote MCP Server](https://peek.com/mcp) is a proprietary service. The code for this project is not open source at this time.
