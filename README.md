@@ -22,6 +22,24 @@
 
 [Peek's MCP Server](https://peek.com/mcp) validates that the experience is actually available in the timeframe you're looking for and provides deep links making snapping up that last spot easy.
 
+### Need A Server Configuration?
+
+```json
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+    "name": "com.peek/mcp",
+    "description": "Build travel itineraries with Peek's 300k+ experiences. Search, details, and availability!",
+    "status": "active",
+    "version": "0.1.0",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mcp.peek.com"
+        }
+    ]
+}
+```
+
 ## Why a Peek Remote MCP Server?
 
 Organizing the perfect trip used to be a lot of work, involving many hours of research. However, thanks to generative AI assistants, building the perfect, personalized itinerary has become a breeze.
