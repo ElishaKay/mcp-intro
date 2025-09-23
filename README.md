@@ -24,6 +24,8 @@
 
 ### Need A Server Configuration?
 
+Also located in the `server.json` file in this repo.
+
 ```json
 {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",

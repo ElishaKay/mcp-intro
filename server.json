@@ -1,0 +1,13 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+    "name": "com.peek/mcp",
+    "description": "Build travel itineraries with Peek's 300k+ experiences. Search, details, and availability!",
+    "status": "active",
+    "version": "0.1.0",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mcp.peek.com"
+        }
+    ]
+}
