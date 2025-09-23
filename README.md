@@ -17,7 +17,7 @@
 
 * MCP Server: `https://mcp.peek.com`
 * Public Page: [peek.com/mcp](https://peek.com/mcp)
-* Bug reports: [Feedback Form](https://tally.so/r/wk2Gl1)
+* Improvement Suggestions: [Feedback Form](https://tally.so/r/wk2Gl1)
 * Custom GPT (backup option): [Peek's OpenAI CustomGPT](https://chatgpt.com/g/g-68ba0d2499ec8191bf6e119df33ac586-peek-experiences)
 
 [Peek's MCP Server](https://peek.com/mcp) validates that the experience is actually available in the timeframe you're looking for and provides deep links making snapping up that last spot easy.
@@ -56,4 +56,4 @@ MCP stands for Model Context Protocol. It is a standard originally introduced by
 
 ## Where Is the Code?
 
-Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, [Peek's Remote MCP Server](https://peek.com/mcp) is a proprietary service. The code for this project is not open source at this time.
+Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, [Peek's Remote MCP Server](https://peek.com/mcp) is a proprietary service. The code for this project is not open source at this time. For any feedback, please contact us using the [Feedback Form](https://tally.so/r/wk2Gl1).
