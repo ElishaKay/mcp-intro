@@ -77,3 +77,8 @@ MCP stands for Model Context Protocol. It is a standard originally introduced by
 ## Where Is the Code?
 
 Offering the service as a remote service instead of a local tool makes it easier to use with your favorite AI assistant. As such, [Peek's Remote MCP Server](https://peek.com/mcp) is a proprietary service. The code for this project is not open source at this time. For any feedback, please contact us using the [Feedback Form](https://tally.so/r/wk2Gl1).
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/peek-travel-mcp-intro).
+
